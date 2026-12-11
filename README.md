@@ -6,7 +6,7 @@ Reads customer emails, sorts them, and drafts the easy replies, so the humans ca
 
 I built this as a learning project to understand what it takes to run an AI feature properly: not just calling a model, but testing it, watching it, and putting guardrails around it. The pretend customer is a small bike repair shop that gets the same handful of questions every day.
 
-**Live:** _add your Render URL here_
+**Live:** (https://dispatch-first.onrender.com/)
 
 ---
 
